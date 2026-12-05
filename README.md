@@ -1,5 +1,3 @@
-> **Upstream Attribution:** Vanthex English Edition of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), originally developed by its upstream authors and distributed under the **MIT** license. All original `LICENSE`, `NOTICE`, and copyright notices are preserved intact.
-
 <p align="center">
   <a href="https://vanthex.io">
     <img src="./assets/vanthex-logo.png" alt="Vanthex Logo" width="220" />
